@@ -1,4 +1,4 @@
-FROM docker.io/caddy:2.11.8-builder AS builder
+FROM docker.io/caddy:2.11.9-builder AS builder
 
 RUN xcaddy build \
     --with github.com/caddy-dns/cloudflare
